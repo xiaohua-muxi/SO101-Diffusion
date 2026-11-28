@@ -1,0 +1,492 @@
+{
+  "original_zip_sha256": "77eeb48f738bf51ae9d4ee67fc9135d3d524b1bc322ab6683aa2b81e6acdef4d",
+  "original_file_count": 32,
+  "inventory": [
+    {
+      "path": "ACT_real_robot_test_20261118/act_lab.py",
+      "bytes": 52710,
+      "original_sha256": "9882849ca929b8c5cd80a3997a0f0538293b6f486d79c4b2748175a276d9daf2",
+      "reviewed_sha256": "9882849ca929b8c5cd80a3997a0f0538293b6f486d79c4b2748175a276d9daf2"
+    },
+    {
+      "path": "ACT_real_robot_test_20261118/lab_config.json",
+      "bytes": 1665,
+      "original_sha256": "e36565468fcbde7821e2ad15d25b021eadc4d1bbc0521aa09e375ec9730fcdb6",
+      "reviewed_sha256": "e36565468fcbde7821e2ad15d25b021eadc4d1bbc0521aa09e375ec9730fcdb6"
+    },
+    {
+      "path": "ACT_real_robot_test_20261118/REAL_ROBOT_DIAGNOSIS_20261120.md",
+      "bytes": 2108,
+      "original_sha256": "61a5209fc4004068dc3e2e425fc5b84a639101587dc58a80a8ecb0ad24e08547",
+      "reviewed_sha256": "61a5209fc4004068dc3e2e425fc5b84a639101587dc58a80a8ecb0ad24e08547"
+    },
+    {
+      "path": "lab_execute/act70_policy.py",
+      "bytes": 4551,
+      "original_sha256": "375b84c8b58becab0c6ce7d6a0c4d63546d91a960f09358b63d002e7362d39ef",
+      "reviewed_sha256": "375b84c8b58becab0c6ce7d6a0c4d63546d91a960f09358b63d002e7362d39ef"
+    },
+    {
+      "path": "lab_execute/diffusion_lab.py",
+      "bytes": 63591,
+      "original_sha256": "870893e985569b4d64ffb995d08c224de5921a9948f07b01ed8e670c9067d8be",
+      "reviewed_sha256": "24dd4654b585a2715ab8a70a5d4bb4e9a1f472048ad37df218048f57feb04b31"
+    },
+    {
+      "path": "lab_execute/lab_shadow.py",
+      "bytes": 18794,
+      "original_sha256": "4f489f50fd8fb8df1b905ad215b83cb7763c40f2f23fe2c4676ae7d8aa14022e",
+      "reviewed_sha256": "4f489f50fd8fb8df1b905ad215b83cb7763c40f2f23fe2c4676ae7d8aa14022e"
+    },
+    {
+      "path": "lab_execute/results/full_20261127_164525_125138/actions.csv",
+      "bytes": 206322,
+      "original_sha256": "4f91a74735408b652a8bf1bba56cfff3ecbc772158496fb5d3af17045f1d0d80",
+      "reviewed_sha256": "4f91a74735408b652a8bf1bba56cfff3ecbc772158496fb5d3af17045f1d0d80"
+    },
+    {
+      "path": "lab_execute/results/full_20261127_164525_125138/plans.csv",
+      "bytes": 98461,
+      "original_sha256": "e0e1d11c375121144afc2046bf5a5e3f8c7eb247e51c9434ca44cce0634ee9e2",
+      "reviewed_sha256": "e0e1d11c375121144afc2046bf5a5e3f8c7eb247e51c9434ca44cce0634ee9e2"
+    },
+    {
+      "path": "lab_execute/results/full_20261127_164525_125138/start_top.jpg",
+      "bytes": 43893,
+      "original_sha256": "c9f6df4cc549c067deda3fd9759e7fc21ea9e63f71c572bad3d4868ea0dac84d",
+      "reviewed_sha256": "c9f6df4cc549c067deda3fd9759e7fc21ea9e63f71c572bad3d4868ea0dac84d"
+    },
+    {
+      "path": "lab_execute/results/full_20261127_164525_125138/start_wrist.jpg",
+      "bytes": 27543,
+      "original_sha256": "a39cefd3441931732d5d58692e7c362212443948338f2bdc06919abf3ee203de",
+      "reviewed_sha256": "a39cefd3441931732d5d58692e7c362212443948338f2bdc06919abf3ee203de"
+    },
+    {
+      "path": "lab_execute/results/full_20261127_164525_125138/summary.json",
+      "bytes": 31506,
+      "original_sha256": "53e9d0a9e6900497f38ab757af57a5786424ceaf62b90c253df152155b19d682",
+      "reviewed_sha256": "53e9d0a9e6900497f38ab757af57a5786424ceaf62b90c253df152155b19d682"
+    },
+    {
+      "path": "lab_execute/results/full_20261127_165455_342582/actions.csv",
+      "bytes": 17448,
+      "original_sha256": "c7e42a347eb094812d5d5f8345a1de0dbad6ea86ffd325d956679ba05446418d",
+      "reviewed_sha256": "c7e42a347eb094812d5d5f8345a1de0dbad6ea86ffd325d956679ba05446418d"
+    },
+    {
+      "path": "lab_execute/results/full_20261127_165455_342582/plans.csv",
+      "bytes": 15488,
+      "original_sha256": "71f63d90444139ac686e5043d681ef221afbc71d761b0be90e54d0bb8e3dc04f",
+      "reviewed_sha256": "71f63d90444139ac686e5043d681ef221afbc71d761b0be90e54d0bb8e3dc04f"
+    },
+    {
+      "path": "lab_execute/results/full_20261127_165455_342582/start_top.jpg",
+      "bytes": 44392,
+      "original_sha256": "6a84fb458d4da6bca2f44f26ef2165656b7bfefce3d2d39de88a61c80f7e4b81",
+      "reviewed_sha256": "6a84fb458d4da6bca2f44f26ef2165656b7bfefce3d2d39de88a61c80f7e4b81"
+    },
+    {
+      "path": "lab_execute/results/full_20261127_165455_342582/start_wrist.jpg",
+      "bytes": 31550,
+      "original_sha256": "33c14bbafa291dfef15046b525b844af2cab4b403e4a98ed68785476426787dd",
+      "reviewed_sha256": "33c14bbafa291dfef15046b525b844af2cab4b403e4a98ed68785476426787dd"
+    },
+    {
+      "path": "lab_execute/results/full_20261127_165455_342582/summary.json",
+      "bytes": 6546,
+      "original_sha256": "bc544bc55c88e1b7b20fe9b8efec37ede40372aaeb8bc529598a0e377c5dd766",
+      "reviewed_sha256": "bc544bc55c88e1b7b20fe9b8efec37ede40372aaeb8bc529598a0e377c5dd766"
+    },
+    {
+      "path": "lab_execute/results/lift_20261127_171036_572107/actions.csv",
+      "bytes": 14200,
+      "original_sha256": "f53e5a82e7c6026485839bd794ae00984e2c20fc0bc472b82c7da4f2e9307267",
+      "reviewed_sha256": "f53e5a82e7c6026485839bd794ae00984e2c20fc0bc472b82c7da4f2e9307267"
+    },
+    {
+      "path": "lab_execute/results/lift_20261127_171036_572107/end_top.jpg",
+      "bytes": 44554,
+      "original_sha256": "3bfd8b39edbced1485152b304240ef460c9ef97938a27723f7b5be3c1371e7fa",
+      "reviewed_sha256": "3bfd8b39edbced1485152b304240ef460c9ef97938a27723f7b5be3c1371e7fa"
+    },
+    {
+      "path": "lab_execute/results/lift_20261127_171036_572107/end_wrist.jpg",
+      "bytes": 22931,
+      "original_sha256": "24caffab56473d23deda772c8cc7dd3041fe82f99ea43005b7e7cb8c16a53002",
+      "reviewed_sha256": "24caffab56473d23deda772c8cc7dd3041fe82f99ea43005b7e7cb8c16a53002"
+    },
+    {
+      "path": "lab_execute/results/lift_20261127_171036_572107/plans.csv",
+      "bytes": 12524,
+      "original_sha256": "f5e0790a68ac0279d8779bd53bcad77b6ed6741d8a4e048902a88e8ba2c75ca5",
+      "reviewed_sha256": "f5e0790a68ac0279d8779bd53bcad77b6ed6741d8a4e048902a88e8ba2c75ca5"
+    },
+    {
+      "path": "lab_execute/results/lift_20261127_171036_572107/start_top.jpg",
+      "bytes": 44186,
+      "original_sha256": "8b0f8334ca8a8935193187f5686d44b807e331b04a70d90bf703b223581b6121",
+      "reviewed_sha256": "8b0f8334ca8a8935193187f5686d44b807e331b04a70d90bf703b223581b6121"
+    },
+    {
+      "path": "lab_execute/results/lift_20261127_171036_572107/start_wrist.jpg",
+      "bytes": 29445,
+      "original_sha256": "e8bb27c879c0f1b9dd999eb2ddbd9cb47a56fd163582b77076f6b067e8838ea5",
+      "reviewed_sha256": "e8bb27c879c0f1b9dd999eb2ddbd9cb47a56fd163582b77076f6b067e8838ea5"
+    },
+    {
+      "path": "lab_execute/results/lift_20261127_171036_572107/summary.json",
+      "bytes": 6110,
+      "original_sha256": "36090bc11ac0881af37c3539b9543c31321cf94f7454dd75078dede779f5ce94",
+      "reviewed_sha256": "36090bc11ac0881af37c3539b9543c31321cf94f7454dd75078dede779f5ce94"
+    },
+    {
+      "path": "lab_execute/results/predict_20261127_170959_165177/summary.json",
+      "bytes": 1201,
+      "original_sha256": "0288e3a67f90cc68d517af16825599940bae059e415263aecf2f1805e23d358e",
+      "reviewed_sha256": "0288e3a67f90cc68d517af16825599940bae059e415263aecf2f1805e23d358e"
+    },
+    {
+      "path": "lab_execute/results/reset_20261127_171030_213987/summary.json",
+      "bytes": 4795,
+      "original_sha256": "c40553f4f629805d1a01c75a809eaa350b8496f9b831d3c742940b6a0ab7f220",
+      "reviewed_sha256": "c40553f4f629805d1a01c75a809eaa350b8496f9b831d3c742940b6a0ab7f220"
+    },
+    {
+      "path": "lab_execute/results/servo_status_20261127_170747_921532.json",
+      "bytes": 2341,
+      "original_sha256": "b72968f75d5f255caf4d8d43646ec772182545f84711e06528ee27b9ad661b6d",
+      "reviewed_sha256": "b72968f75d5f255caf4d8d43646ec772182545f84711e06528ee27b9ad661b6d"
+    },
+    {
+      "path": "lab_execute/S1_O_LEFT_reference.jpg",
+      "bytes": 142315,
+      "original_sha256": "6a8d74f8de0ff250232563d21b335d9401d99cebb69061f35ddadf744c4532fd",
+      "reviewed_sha256": "6a8d74f8de0ff250232563d21b335d9401d99cebb69061f35ddadf744c4532fd"
+    },
+    {
+      "path": "lab_execute/start.cmd",
+      "bytes": 543,
+      "original_sha256": "5d3b72fca8b355c14db1a8691249aa78883293f9dcca1d46671551b9074a1ce4",
+      "reviewed_sha256": "5eec0dd6279bc0f1dc4ee2c3655c195d845a90496fe0f0d403a42ba871ff4f44"
+    },
+    {
+      "path": "model_metadata/config.json",
+      "bytes": 2378,
+      "original_sha256": "ad35315d3a9800f83e157a9eeac514f2b4e423418a57932d756c65f589c66c17",
+      "reviewed_sha256": "ad35315d3a9800f83e157a9eeac514f2b4e423418a57932d756c65f589c66c17"
+    },
+    {
+      "path": "model_metadata/policy_postprocessor.json",
+      "bytes": 689,
+      "original_sha256": "a8b5af52cac72a290ba8d804cb7083c0176d03a1bee4b27f2a5be5b5815e9bdf",
+      "reviewed_sha256": "a8b5af52cac72a290ba8d804cb7083c0176d03a1bee4b27f2a5be5b5815e9bdf"
+    },
+    {
+      "path": "model_metadata/policy_preprocessor.json",
+      "bytes": 1387,
+      "original_sha256": "7ae7fd9c961c18f28c0f6d1f03d1ea6b550ab5e641b3ef288c2b32934f42e699",
+      "reviewed_sha256": "7ae7fd9c961c18f28c0f6d1f03d1ea6b550ab5e641b3ef288c2b32934f42e699"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6460,
+      "original_sha256": "b19575ca2354887ecab7c74533363cea2000d3c7fa1e6fb04426f71c82073ba4",
+      "reviewed_sha256": "b19575ca2354887ecab7c74533363cea2000d3c7fa1e6fb04426f71c82073ba4"
+    }
+  ],
+  "parsed_summaries": [
+    {
+      "folder": "full_20261127_164525_125138",
+      "version": "20261127-diffusion-continuous-full",
+      "mode": "full",
+      "stop_reason": "guard_or_fault",
+      "error": "StopTrial: ACTUATOR_NOT_FOLLOWING: elbow_flex measured=-24.35 requested=-26.95",
+      "commands": 565,
+      "plans": 95,
+      "chunks_ended_stale": 27,
+      "chunks_played_in_full": 35,
+      "steps_previewed": 0,
+      "hold": "goal_readback_verified",
+      "last_goal_feedback": [
+        {
+          "elapsed_s": 20.219,
+          "commands": 550,
+          "present": {
+            "shoulder_pan": -44.879120879120876,
+            "shoulder_lift": 20.747252747252748,
+            "elbow_flex": -24.35164835164835,
+            "wrist_flex": 69.49450549450549,
+            "wrist_roll": -17.186813186813186,
+            "gripper": 21.059876118375776
+          },
+          "last_command": {
+            "shoulder_pan": -43.5693359375,
+            "shoulder_lift": 19.30768585205078,
+            "elbow_flex": -26.4158935546875,
+            "wrist_flex": 70.13599395751953,
+            "wrist_roll": -16.839752197265625,
+            "gripper": 20.250892639160156
+          },
+          "goal_readback": {
+            "shoulder_pan": -43.64835164835165,
+            "shoulder_lift": 19.252747252747252,
+            "elbow_flex": -26.46153846153846,
+            "wrist_flex": 70.10989010989012,
+            "wrist_roll": -16.923076923076923,
+            "gripper": 20.23399862353751
+          },
+          "goal_minus_command": {
+            "shoulder_pan": -0.0790157108516496,
+            "shoulder_lift": -0.0549385993035294,
+            "elbow_flex": -0.0456449068509599,
+            "wrist_flex": -0.026103847629414645,
+            "wrist_roll": -0.08332472581129835,
+            "gripper": -0.01689401562264692
+          }
+        }
+      ]
+    },
+    {
+      "folder": "full_20261127_165455_342582",
+      "version": "20261127-diffusion-continuous-full",
+      "mode": "full",
+      "stop_reason": "guard_or_fault",
+      "error": "StopTrial: ACTUATOR_NOT_FOLLOWING: elbow_flex measured=94.77 requested=89.77",
+      "commands": 49,
+      "plans": 16,
+      "chunks_ended_stale": 1,
+      "chunks_played_in_full": 1,
+      "steps_previewed": 0,
+      "hold": "goal_readback_verified",
+      "last_goal_feedback": [
+        {
+          "elapsed_s": 2.025,
+          "commands": 35,
+          "present": {
+            "shoulder_pan": -14.373626373626374,
+            "shoulder_lift": -101.45054945054945,
+            "elbow_flex": 94.76923076923077,
+            "wrist_flex": 72.74725274725274,
+            "wrist_roll": 2.4175824175824174,
+            "gripper": 0.6194081211286993
+          },
+          "last_command": {
+            "shoulder_pan": -14.601573944091797,
+            "shoulder_lift": -99.66758241758242,
+            "elbow_flex": 89.76923076923077,
+            "wrist_flex": 71.77506256103516,
+            "wrist_roll": 3.6007442474365234,
+            "gripper": 0.044679172337055206
+          },
+          "goal_readback": {
+            "shoulder_pan": -14.637362637362637,
+            "shoulder_lift": -99.6923076923077,
+            "elbow_flex": 89.75824175824175,
+            "wrist_flex": 71.6923076923077,
+            "wrist_roll": 3.5604395604395602,
+            "gripper": 0.0
+          },
+          "goal_minus_command": {
+            "shoulder_pan": -0.03578869327084,
+            "shoulder_lift": -0.024725274725270197,
+            "elbow_flex": -0.010989010989021608,
+            "wrist_flex": -0.08275486872746285,
+            "wrist_roll": -0.04030468699696321,
+            "gripper": -0.044679172337055206
+          }
+        }
+      ]
+    },
+    {
+      "folder": "lift_20261127_171036_572107",
+      "version": "20261127-diffusion-servo-status",
+      "mode": "lift",
+      "stop_reason": "guard_or_fault",
+      "error": "StopTrial: ACTUATOR_NOT_FOLLOWING: elbow_flex measured=95.30 requested=90.30",
+      "commands": 40,
+      "plans": 13,
+      "chunks_ended_stale": 1,
+      "chunks_played_in_full": 1,
+      "steps_previewed": 0,
+      "hold": "goal_readback_verified",
+      "last_goal_feedback": [
+        {
+          "elapsed_s": 2.022,
+          "commands": 36,
+          "present": {
+            "shoulder_pan": -14.989010989010989,
+            "shoulder_lift": -98.72527472527473,
+            "elbow_flex": 95.2967032967033,
+            "wrist_flex": 71.42857142857143,
+            "wrist_roll": 3.120879120879121,
+            "gripper": 0.6194081211286993
+          },
+          "last_command": {
+            "shoulder_pan": -15.87841796875,
+            "shoulder_lift": -96.81318681318682,
+            "elbow_flex": 90.2967032967033,
+            "wrist_flex": 70.62026977539062,
+            "wrist_roll": 3.8638744354248047,
+            "gripper": 0.2503827214241028
+          },
+          "goal_readback": {
+            "shoulder_pan": -15.956043956043956,
+            "shoulder_lift": -96.87912087912088,
+            "elbow_flex": 90.28571428571429,
+            "wrist_flex": 70.54945054945055,
+            "wrist_roll": 3.8241758241758244,
+            "gripper": 0.20646937370956642
+          },
+          "goal_minus_command": {
+            "shoulder_pan": -0.0776259872939562,
+            "shoulder_lift": -0.0659340659340586,
+            "elbow_flex": -0.010989010989007397,
+            "wrist_flex": -0.0708192259400704,
+            "wrist_roll": -0.03969861124898033,
+            "gripper": -0.043913347714536366
+          }
+        }
+      ]
+    },
+    {
+      "folder": "predict_20261127_170959_165177",
+      "version": "20261127-diffusion-servo-status",
+      "mode": "predict",
+      "stop_reason": "time_limit",
+      "error": null,
+      "commands": 0,
+      "plans": 30,
+      "chunks_ended_stale": 6,
+      "chunks_played_in_full": 23,
+      "steps_previewed": 233,
+      "hold": "not_required",
+      "last_goal_feedback": []
+    },
+    {
+      "folder": "reset_20261127_171030_213987",
+      "version": "20261127-diffusion-servo-status",
+      "mode": "reset",
+      "stop_reason": "reset_ok",
+      "error": null,
+      "commands": 44,
+      "plans": 0,
+      "chunks_ended_stale": 0,
+      "chunks_played_in_full": 0,
+      "steps_previewed": 0,
+      "hold": "reset_target_readback_verified",
+      "last_goal_feedback": []
+    }
+  ],
+  "parsed_csvs": [
+    {
+      "path": "lab_execute/results/full_20261127_164525_125138/actions.csv",
+      "rows": 565,
+      "all_numeric_finite": true,
+      "sent_rows": 565,
+      "last_elapsed_s": 20.6898,
+      "first_plan_offsets": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "first_plan_ages_ms": [
+        306.9,
+        339.4,
+        373.1,
+        407.1
+      ],
+      "used_steps_per_plan_distribution": {
+        "4": 7,
+        "6": 1,
+        "2": 9,
+        "3": 17,
+        "8": 35,
+        "7": 26
+      },
+      "max_plan_age_ms": 408.4
+    },
+    {
+      "path": "lab_execute/results/full_20261127_164525_125138/plans.csv",
+      "rows": 760,
+      "all_numeric_finite": true
+    },
+    {
+      "path": "lab_execute/results/full_20261127_165455_342582/actions.csv",
+      "rows": 49,
+      "all_numeric_finite": true,
+      "sent_rows": 49,
+      "last_elapsed_s": 2.666,
+      "first_plan_offsets": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "first_plan_ages_ms": [
+        307.8,
+        340.2,
+        374.2,
+        408.2
+      ],
+      "used_steps_per_plan_distribution": {
+        "4": 1,
+        "5": 1,
+        "2": 4,
+        "8": 1,
+        "3": 8
+      },
+      "max_plan_age_ms": 408.2
+    },
+    {
+      "path": "lab_execute/results/full_20261127_165455_342582/plans.csv",
+      "rows": 128,
+      "all_numeric_finite": true
+    },
+    {
+      "path": "lab_execute/results/lift_20261127_171036_572107/actions.csv",
+      "rows": 40,
+      "all_numeric_finite": true,
+      "sent_rows": 40,
+      "last_elapsed_s": 2.1574,
+      "first_plan_offsets": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "first_plan_ages_ms": [
+        306.8,
+        338.9,
+        372.9,
+        406.4
+      ],
+      "used_steps_per_plan_distribution": {
+        "4": 1,
+        "8": 1,
+        "2": 2,
+        "3": 8
+      },
+      "max_plan_age_ms": 406.4
+    },
+    {
+      "path": "lab_execute/results/lift_20261127_171036_572107/plans.csv",
+      "rows": 104,
+      "all_numeric_finite": true
+    }
+  ],
+  "unchanged_ast": [
+    "read_joints",
+    "read_reference",
+    "limit_command",
+    "TrialMotionGuard",
+    "hold",
+    "run_auto_reset",
+    "bus_connect",
+    "grasp_plan_start",
+    "diffusion_lead_limits"
+  ],
+  "all_safety_constants_unchanged": true,
+  "note": "Offline inspection only; no real hardware or model inference validation."
+}

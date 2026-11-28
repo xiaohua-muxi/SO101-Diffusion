@@ -1,0 +1,108 @@
+{
+  "version": "20261127-diffusion-servo-status",
+  "port": "COM10",
+  "state": "idle_snapshot",
+  "raw_registers": {
+    "Status": {
+      "shoulder_lift": 0,
+      "elbow_flex": 0,
+      "wrist_flex": 0
+    },
+    "Torque_Enable": {
+      "shoulder_lift": 1,
+      "elbow_flex": 1,
+      "wrist_flex": 1
+    },
+    "Operating_Mode": {
+      "shoulder_lift": 0,
+      "elbow_flex": 0,
+      "wrist_flex": 0
+    },
+    "Moving": {
+      "shoulder_lift": 0,
+      "elbow_flex": 0,
+      "wrist_flex": 0
+    },
+    "Present_Position": {
+      "shoulder_lift": 1005,
+      "elbow_flex": 3149,
+      "wrist_flex": 2764
+    },
+    "Goal_Position": {
+      "shoulder_lift": 1002,
+      "elbow_flex": 3139,
+      "wrist_flex": 2764
+    },
+    "Present_Velocity": {
+      "shoulder_lift": 0,
+      "elbow_flex": 0,
+      "wrist_flex": 0
+    },
+    "Present_Voltage": {
+      "shoulder_lift": 72,
+      "elbow_flex": 72,
+      "wrist_flex": 72
+    },
+    "Present_Temperature": {
+      "shoulder_lift": 30,
+      "elbow_flex": 30,
+      "wrist_flex": 29
+    },
+    "Present_Current": {
+      "shoulder_lift": 0,
+      "elbow_flex": 0,
+      "wrist_flex": 0
+    },
+    "Present_Load": {
+      "shoulder_lift": 24,
+      "elbow_flex": 52,
+      "wrist_flex": 0
+    },
+    "P_Coefficient": {
+      "shoulder_lift": 16,
+      "elbow_flex": 16,
+      "wrist_flex": 16
+    },
+    "I_Coefficient": {
+      "shoulder_lift": 0,
+      "elbow_flex": 0,
+      "wrist_flex": 0
+    },
+    "D_Coefficient": {
+      "shoulder_lift": 32,
+      "elbow_flex": 32,
+      "wrist_flex": 32
+    },
+    "CW_Dead_Zone": {
+      "shoulder_lift": 1,
+      "elbow_flex": 1,
+      "wrist_flex": 1
+    },
+    "CCW_Dead_Zone": {
+      "shoulder_lift": 1,
+      "elbow_flex": 1,
+      "wrist_flex": 1
+    },
+    "Max_Torque_Limit": {
+      "shoulder_lift": 1000,
+      "elbow_flex": 1000,
+      "wrist_flex": 1000
+    },
+    "Torque_Limit": {
+      "shoulder_lift": 1000,
+      "elbow_flex": 1000,
+      "wrist_flex": 1000
+    },
+    "Protection_Current": {
+      "shoulder_lift": 310,
+      "elbow_flex": 310,
+      "wrist_flex": 310
+    },
+    "Overload_Torque": {
+      "shoulder_lift": 80,
+      "elbow_flex": 80,
+      "wrist_flex": 80
+    }
+  },
+  "read_errors": {}
+}

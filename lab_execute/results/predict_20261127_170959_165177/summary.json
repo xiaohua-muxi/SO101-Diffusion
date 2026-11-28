@@ -1,0 +1,48 @@
+{
+  "version": "20261127-diffusion-servo-status",
+  "mode": "predict",
+  "stop_reason": "time_limit",
+  "error": null,
+  "model": "diffusion_runs/train_20261125_085328_007086/checkpoints/010000/pretrained_model",
+  "policy_type": "diffusion",
+  "action_chunk": 8,
+  "top": 1,
+  "wrist": 0,
+  "port": "COM10",
+  "episode": 0,
+  "layout": "S1/O_LEFT",
+  "reference": [
+    -6.109889984130859,
+    -108.21977996826172,
+    96.17582702636719,
+    70.63735961914062,
+    -2.769230842590332,
+    0.7570543885231018
+  ],
+  "commands": 0,
+  "plans": 30,
+  "max_chunk_first_arm_gap": 11.00295316256009,
+  "write_attempted": false,
+  "chunks_ended_stale": 6,
+  "chunks_played_in_full": 23,
+  "steps_previewed": 233,
+  "max_observed_excursion": {
+    "shoulder_pan": 0.0,
+    "shoulder_lift": 0.0,
+    "elbow_flex": 0.0,
+    "wrist_flex": 0.0,
+    "wrist_roll": 0.0,
+    "gripper": 0.0
+  },
+  "hold": "not_required",
+  "operator_result": null,
+  "autonomous_success": null,
+  "inference_seed": 2332,
+  "after_departure_seed": 2311,
+  "seed_switch": null,
+  "first_plan_tail_delta_deg": {
+    "shoulder_pan": -2.398296481960422,
+    "shoulder_lift": 7.000899681678192,
+    "elbow_flex": -15.748082590627149
+  }
+}

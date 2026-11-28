@@ -1,0 +1,162 @@
+--- original/lab_execute/diffusion_lab.py
++++ reviewed/lab_execute/diffusion_lab.py
+@@ -44,7 +44,7 @@
+ NO_DEPARTURE_S = 8.0
+ NO_DEPARTURE_DEG = 3.0
+ START_JOIN_EXCURSION_DEG = 15.0
+-EXECUTOR_VERSION = "20261127-diffusion-servo-status"
++EXECUTOR_VERSION = "20261127-reviewed-r1"
+ AVAILABLE_CHECKPOINTS = (7500, 10000)
+ RESET_STEP = (0.25,) * 5 + (1.0,)
+ # Match the existing ACT reset ramp, rather than the smaller policy-trial lead.
+@@ -181,6 +181,50 @@
+     goal = bus.sync_read("Goal_Position", normalize=False, num_retry=0)
+     if goal != raw:
+         raise StopTrial(f"Hold goal readback mismatch: {goal}")
++
++
++def state_audit(args):
++    """Collect sequential legacy/native samples; never choose a conversion or write a goal."""
++    path = args.out.resolve() / f"state_audit_{stamp()}.json"
++    path.parent.mkdir(parents=True, exist_ok=True)
++    report = {"version": EXECUTOR_VERSION, "port": args.port,
++              "calibration": str(args.calibration.resolve()), "write_attempted": False,
++              "note": "Sequential reads, not the same encoder sample. Keep the arm stationary.",
++              "samples": []}
++    try:
++        calibration = sh.read_json(args.calibration)
++        if set(calibration) != set(JOINTS) or any(
++            calibration[j]["id"] != i
++            or not 0 <= calibration[j]["range_min"] < calibration[j]["range_max"] <= 4095
++            for i, j in enumerate(JOINTS, 1)
++        ):
++            raise ValueError("Unexpected follower calibration; no audit device opened.")
++        with ExitStack() as stack:
++            bus = bus_connect(stack, args.port, calibration)
++            for _ in range(3):
++                started = time.perf_counter()
++                legacy = read_joints(bus, calibration)
++                native = bus.sync_read("Present_Position", normalize=True, num_retry=0)
++                if set(native) != set(JOINTS):
++                    raise StopTrial("MISSING_JOINT_READ")
++                native = finite(native[j] for j in JOINTS)
++                report["samples"].append({
++                    "legacy": dict(zip(JOINTS, legacy)), "native": dict(zip(JOINTS, native)),
++                    "native_minus_legacy": dict(zip(JOINTS, (a-b for a, b in zip(native, legacy)))),
++                    "read_duration_s": time.perf_counter() - started,
++                })
++    except (OSError, ValueError, RuntimeError, KeyError, StopTrial) as error:
++        report["error"] = f"{type(error).__name__}: {error}"
++    write_json(path, report)
++    print(f"STATE_AUDIT_REPORT: {path}", flush=True)
++    return int("error" in report)
++
++
++def check_write_freshness(now, read_started, plan_time, last_seen_pair, plan_max_age):
++    # Include time spent blocked in the position read and later register checks.
++    if (now - read_started > OBS_TIMEOUT or now - plan_time > plan_max_age
++            or now - last_seen_pair > OBS_TIMEOUT):
++        raise StopTrial("PRE_WRITE_DATA_STALE")
+ 
+ 
+ def key_stop(mode):
+@@ -745,6 +789,7 @@
+                         continue
+                     # No catch-up burst: a delayed tick never causes multiple writes.
+                     next_tick = now + TICK
++                    read_started = time.perf_counter()
+                     q = read()
+                     if max(abs(a-b) for a, b in zip(q[:5], last_q[:5])) > 10:
+                         raise StopTrial("JOINT_READ_DISCONTINUITY")
+@@ -776,7 +821,7 @@
+                             raise StopTrial("INFERENCE_TIMEOUT")
+                         if future.done():
+                             result, infer_ms = future.result()
+-                            inference_duration = now - submitted
++                            inference_duration = time.perf_counter() - submitted
+                             if len(result) != chunk_frames:
+                                 raise StopTrial("WRONG_CHUNK_LENGTH")
+                             valid = tuple(finite(a) for a in result)
+@@ -788,6 +833,8 @@
+                             future = None
+                             report["plans"] = next_plan_id
+ 
++                    # Register reads and result logging above may have blocked.
++                    now = time.perf_counter()
+                     # A new plan never replaces the unconsumed tail of a fresh plan.
+                     if plan is not None and (offset >= chunk_frames or now - plan_time > plan_max_age):
+                         if offset < chunk_frames:
+@@ -841,7 +888,7 @@
+                         future = runner.submit(predictor, (previous, latest), active_seed)
+ 
+                     if plan is None:
+-                        if align_grasp and armed:
++                        if motion and armed:
+                             motion_guard.check_following(now, last_sent, q)
+                         if now - plan_wait_from > PLAN_TIMEOUT:
+                             report["plan_wait"] = {
+@@ -865,14 +912,18 @@
+                     tick_before_write = time.perf_counter()
+                     if tick_before_write - t0 >= span:
+                         return "time_limit"
+-                    if tick_before_write - plan_time > plan_max_age or tick_before_write - last_seen_pair > OBS_TIMEOUT:
+-                        raise StopTrial("PRE_WRITE_DATA_STALE")
++                    check_write_freshness(tick_before_write, read_started, plan_time,
++                                          last_seen_pair, plan_max_age)
++                    age = tick_before_write - plan_time
+                     if motion:
+                         motion_guard.observe(tick_before_write, plan_id, candidate, limited, q)
+                         # Mark the write attempt before the SDK call so cleanup also runs after a partial/failed write.
+                         armed = True
+                         report["write_attempted"] = True
+                         bus.sync_write("Goal_Position", dict(zip(JOINTS, limited)), normalize=True, num_retry=0)
++                        # Schedule from completion too: a blocking SDK write cannot
++                        # make the next command fire immediately on return.
++                        next_tick = max(next_tick, time.perf_counter() + TICK)
+                         last_sent = limited
+                         report["commands"] += 1
+                     writer.writerow([round(tick_before_write-t0, 4), plan_id, offset, round(age*1000, 1),
+@@ -913,7 +964,7 @@
+ 
+ def leader_fallback(args, reference):
+     old_path = sh.PROJECT.parent / "ACT_real_robot_test_20261118" / "act_lab.py"
+-    local = HERE.parents[1] / "ACT_real_robot_test_20261118" / "act_lab.py"
++    local = HERE.parent / "ACT_real_robot_test_20261118" / "act_lab.py"
+     path = local if local.is_file() else old_path
+     if not path.is_file():
+         raise FileNotFoundError(f"Leader mode needs the existing act_lab.py: {path}")
+@@ -1064,6 +1115,8 @@
+ 
+ 
+ def execute(args):
++    if args.mode == "state-audit":
++        return state_audit(args)
+     if args.mode == "servo-status":
+         return servo_status(args)
+     if args.mode == "view":
+@@ -1180,8 +1233,10 @@
+ 
+ 
+ def main(argv=None):
+-    parser = argparse.ArgumentParser(description=__doc__)
+-    parser.add_argument("mode", choices=("menu", "verify", "view", "reset", "leader", "servo-status", *STAGES),
++    parser = argparse.ArgumentParser(description=__doc__, epilog=(
++        "This CLI runs Diffusion only. ACT70 is an internal adapter, not a supported CLI mode. "
++        "The archived ACT60 entry is ACT_real_robot_test_20261118/act_lab.py; see CHANGE_REPORT_zh.md."))
++    parser.add_argument("mode", choices=("menu", "verify", "view", "reset", "leader", "servo-status", "state-audit", *STAGES),
+                         nargs="?", default="menu")
+     weights = parser.add_mutually_exclusive_group()
+     weights.add_argument("--model", type=Path)
+--- original/lab_execute/start.cmd
++++ reviewed/lab_execute/start.cmd
+@@ -10,8 +10,10 @@
+     exit /b 1
+ )
+ if /i "%~1"=="--check" (
++    echo Checking DIFFUSION checkpoint 10000. This launcher does not run ACT.
+     "%DIFFUSION_PY%" -B "%~dp0diffusion_lab.py" verify --checkpoint 10000
+ ) else (
++    echo Starting DIFFUSION checkpoint 10000. This launcher does not run ACT.
+     "%DIFFUSION_PY%" -B "%~dp0diffusion_lab.py" menu --checkpoint 10000
+ )
+ set "DIFFUSION_RESULT=%ERRORLEVEL%"

@@ -1,0 +1,1024 @@
+{
+  "version": "20261127-diffusion-continuous-full",
+  "mode": "full",
+  "stop_reason": "guard_or_fault",
+  "error": "StopTrial: ACTUATOR_NOT_FOLLOWING: elbow_flex measured=-24.35 requested=-26.95",
+  "model": "diffusion_runs/train_20261125_085328_007086/checkpoints/010000/pretrained_model",
+  "policy_type": "diffusion",
+  "action_chunk": 8,
+  "top": 1,
+  "wrist": 0,
+  "port": "COM10",
+  "episode": 0,
+  "layout": "S1/O_LEFT",
+  "reference": [
+    -6.109889984130859,
+    -108.21977996826172,
+    96.17582702636719,
+    70.63735961914062,
+    -2.769230842590332,
+    0.7570543885231018
+  ],
+  "commands": 565,
+  "plans": 95,
+  "max_chunk_first_arm_gap": 11.953737028352506,
+  "write_attempted": true,
+  "chunks_ended_stale": 27,
+  "chunks_played_in_full": 35,
+  "steps_previewed": 0,
+  "max_observed_excursion": {
+    "shoulder_pan": 37.802197802197796,
+    "shoulder_lift": 128.7032967032967,
+    "elbow_flex": 120.61538461538461,
+    "wrist_flex": 17.934065934065934,
+    "wrist_roll": 13.362637362637361,
+    "gripper": 21.403991741225052
+  },
+  "hold": "goal_readback_verified",
+  "operator_result": {
+    "assisted": null,
+    "grasped": null,
+    "lifted_clear": null,
+    "unintended_contact": null,
+    "placed_inside_g": null,
+    "released": null,
+    "returned_to_start": null
+  },
+  "autonomous_success": false,
+  "inference_seed": 2332,
+  "after_departure_seed": 2311,
+  "seed_switch": {
+    "elapsed_s": 4.922,
+    "plan": 34,
+    "measured": [
+      -26.76923076923077,
+      -77.53846153846153,
+      68.57142857142857,
+      62.637362637362635,
+      1.978021978021978,
+      0.6194081211286993
+    ]
+  },
+  "grasp_plan_joins": [
+    {
+      "plan": 2,
+      "start_offset": 2,
+      "seed": 2332,
+      "raw_head_arm_gap": 2.247092446128093,
+      "used_head_arm_gap": 2.1731481028127146
+    },
+    {
+      "plan": 3,
+      "start_offset": 6,
+      "seed": 2332,
+      "raw_head_arm_gap": 1.9514404967591048,
+      "used_head_arm_gap": 2.933465475564475
+    },
+    {
+      "plan": 4,
+      "start_offset": 6,
+      "seed": 2332,
+      "raw_head_arm_gap": 3.0248052576086053,
+      "used_head_arm_gap": 3.7010893769316624
+    },
+    {
+      "plan": 5,
+      "start_offset": 6,
+      "seed": 2332,
+      "raw_head_arm_gap": 3.076923663799576,
+      "used_head_arm_gap": 3.7722835331172746
+    },
+    {
+      "plan": 6,
+      "start_offset": 6,
+      "seed": 2332,
+      "raw_head_arm_gap": 3.780220367096277,
+      "used_head_arm_gap": 4.802013355297049
+    },
+    {
+      "plan": 7,
+      "start_offset": 6,
+      "seed": 2332,
+      "raw_head_arm_gap": 4.5714291583050795,
+      "used_head_arm_gap": 4.596391111939823
+    },
+    {
+      "plan": 8,
+      "start_offset": 6,
+      "seed": 2332,
+      "raw_head_arm_gap": 5.362637949513868,
+      "used_head_arm_gap": 4.928433764111858
+    },
+    {
+      "plan": 9,
+      "start_offset": 6,
+      "seed": 2332,
+      "raw_head_arm_gap": 6.153846740722656,
+      "used_head_arm_gap": 4.653456970885557
+    },
+    {
+      "plan": 10,
+      "start_offset": 6,
+      "seed": 2332,
+      "raw_head_arm_gap": 6.563219594431445,
+      "used_head_arm_gap": 5.457707667088769
+    },
+    {
+      "plan": 11,
+      "start_offset": 5,
+      "seed": 2332,
+      "raw_head_arm_gap": 6.7183352459917955,
+      "used_head_arm_gap": 3.815836812113673
+    },
+    {
+      "plan": 12,
+      "start_offset": 5,
+      "seed": 2332,
+      "raw_head_arm_gap": 6.335233835073623,
+      "used_head_arm_gap": 4.281381460336533
+    },
+    {
+      "plan": 13,
+      "start_offset": 5,
+      "seed": 2332,
+      "raw_head_arm_gap": 6.080663408551899,
+      "used_head_arm_gap": 4.579675946916851
+    },
+    {
+      "plan": 14,
+      "start_offset": 6,
+      "seed": 2332,
+      "raw_head_arm_gap": 6.4524114420125755,
+      "used_head_arm_gap": 5.380424080314214
+    },
+    {
+      "plan": 15,
+      "start_offset": 5,
+      "seed": 2332,
+      "raw_head_arm_gap": 5.66984256283267,
+      "used_head_arm_gap": 5.00825802310483
+    },
+    {
+      "plan": 16,
+      "start_offset": 5,
+      "seed": 2332,
+      "raw_head_arm_gap": 5.084681416605861,
+      "used_head_arm_gap": 5.834187601948827
+    },
+    {
+      "plan": 17,
+      "start_offset": 5,
+      "seed": 2332,
+      "raw_head_arm_gap": 4.177971473106965,
+      "used_head_arm_gap": 7.08626036591582
+    },
+    {
+      "plan": 18,
+      "start_offset": 5,
+      "seed": 2332,
+      "raw_head_arm_gap": 4.152847457718067,
+      "used_head_arm_gap": 7.308765872494206
+    },
+    {
+      "plan": 19,
+      "start_offset": 5,
+      "seed": 2332,
+      "raw_head_arm_gap": 4.746928456065419,
+      "used_head_arm_gap": 6.713758866865561
+    },
+    {
+      "plan": 20,
+      "start_offset": 5,
+      "seed": 2332,
+      "raw_head_arm_gap": 4.463576599791807,
+      "used_head_arm_gap": 7.332504607818933
+    },
+    {
+      "plan": 21,
+      "start_offset": 5,
+      "seed": 2332,
+      "raw_head_arm_gap": 4.8134864555610335,
+      "used_head_arm_gap": 7.801439557756694
+    },
+    {
+      "plan": 22,
+      "start_offset": 5,
+      "seed": 2332,
+      "raw_head_arm_gap": 4.9822835398244365,
+      "used_head_arm_gap": 8.001896114139768
+    },
+    {
+      "plan": 23,
+      "start_offset": 5,
+      "seed": 2332,
+      "raw_head_arm_gap": 4.934640905359288,
+      "used_head_arm_gap": 8.433388846261167
+    },
+    {
+      "plan": 24,
+      "start_offset": 5,
+      "seed": 2332,
+      "raw_head_arm_gap": 4.513594239622677,
+      "used_head_arm_gap": 9.666547838148176
+    },
+    {
+      "plan": 25,
+      "start_offset": 5,
+      "seed": 2332,
+      "raw_head_arm_gap": 5.321826138339205,
+      "used_head_arm_gap": 9.814199929708963
+    },
+    {
+      "plan": 26,
+      "start_offset": 5,
+      "seed": 2332,
+      "raw_head_arm_gap": 4.922831273340918,
+      "used_head_arm_gap": 10.130229404994424
+    },
+    {
+      "plan": 27,
+      "start_offset": 5,
+      "seed": 2332,
+      "raw_head_arm_gap": 4.919875427916807,
+      "used_head_arm_gap": 9.99609266008649
+    },
+    {
+      "plan": 28,
+      "start_offset": 4,
+      "seed": 2332,
+      "raw_head_arm_gap": 4.3743385063422835,
+      "used_head_arm_gap": 7.653508448338769
+    },
+    {
+      "plan": 29,
+      "start_offset": 4,
+      "seed": 2332,
+      "raw_head_arm_gap": 3.939784458705361,
+      "used_head_arm_gap": 8.396077334225836
+    },
+    {
+      "plan": 30,
+      "start_offset": 4,
+      "seed": 2332,
+      "raw_head_arm_gap": 3.652947897439475,
+      "used_head_arm_gap": 8.709714030171483
+    },
+    {
+      "plan": 31,
+      "start_offset": 4,
+      "seed": 2332,
+      "raw_head_arm_gap": 3.6611829485212013,
+      "used_head_arm_gap": 9.02645303914835
+    },
+    {
+      "plan": 32,
+      "start_offset": 4,
+      "seed": 2332,
+      "raw_head_arm_gap": 3.218185089446692,
+      "used_head_arm_gap": 9.737941196986611
+    },
+    {
+      "plan": 33,
+      "start_offset": 4,
+      "seed": 2332,
+      "raw_head_arm_gap": 2.8537728445870556,
+      "used_head_arm_gap": 10.13311180701622
+    }
+  ],
+  "command_lead_limits": {
+    "shoulder_pan": 2.0,
+    "shoulder_lift": 2.0,
+    "elbow_flex": 5.0,
+    "wrist_flex": 5.0,
+    "wrist_roll": 2.0,
+    "gripper": 4.0
+  },
+  "stop_on_plan_reversal": false,
+  "first_plan_tail_delta_deg": {
+    "shoulder_pan": -3.0473521305964546,
+    "shoulder_lift": 4.0041778061416125,
+    "elbow_flex": -4.551394955142513
+  },
+  "live_goal_feedback": [
+    {
+      "elapsed_s": 1.012,
+      "commands": 16,
+      "present": {
+        "shoulder_pan": -9.89010989010989,
+        "shoulder_lift": -106.63736263736264,
+        "elbow_flex": 95.2967032967033,
+        "wrist_flex": 72.74725274725274,
+        "wrist_roll": 0.3956043956043956,
+        "gripper": 0.6194081211286993
+      },
+      "last_command": {
+        "shoulder_pan": -11.23175048828125,
+        "shoulder_lift": -104.98901098901099,
+        "elbow_flex": 91.12606811523438,
+        "wrist_flex": 71.00782775878906,
+        "wrist_roll": 1.3418731689453125,
+        "gripper": 0.0
+      },
+      "goal_readback": {
+        "shoulder_pan": -11.296703296703297,
+        "shoulder_lift": -105.05494505494505,
+        "elbow_flex": 91.07692307692308,
+        "wrist_flex": 70.98901098901099,
+        "wrist_roll": 1.2747252747252746,
+        "gripper": 0.0
+      },
+      "goal_minus_command": {
+        "shoulder_pan": -0.06495280842204743,
+        "shoulder_lift": -0.0659340659340586,
+        "elbow_flex": -0.0491450383112948,
+        "wrist_flex": -0.018816769778069897,
+        "wrist_roll": -0.06714789422003786,
+        "gripper": 0.0
+      }
+    },
+    {
+      "elapsed_s": 2.024,
+      "commands": 32,
+      "present": {
+        "shoulder_pan": -14.813186813186814,
+        "shoulder_lift": -100.83516483516483,
+        "elbow_flex": 90.1978021978022,
+        "wrist_flex": 70.72527472527473,
+        "wrist_roll": 1.978021978021978,
+        "gripper": 0.6194081211286993
+      },
+      "last_command": {
+        "shoulder_pan": -16.621219635009766,
+        "shoulder_lift": -99.0989010989011,
+        "elbow_flex": 85.37362637362638,
+        "wrist_flex": 68.77349853515625,
+        "wrist_roll": 2.604907989501953,
+        "gripper": 0.0
+      },
+      "goal_readback": {
+        "shoulder_pan": -16.65934065934066,
+        "shoulder_lift": -99.16483516483517,
+        "elbow_flex": 85.36263736263736,
+        "wrist_flex": 68.7032967032967,
+        "wrist_roll": 2.5934065934065935,
+        "gripper": 0.0
+      },
+      "goal_minus_command": {
+        "shoulder_pan": -0.038121024330894926,
+        "shoulder_lift": -0.0659340659340728,
+        "elbow_flex": -0.010989010989021608,
+        "wrist_flex": -0.0702018318595492,
+        "wrist_roll": -0.011501396095359606,
+        "gripper": 0.0
+      }
+    },
+    {
+      "elapsed_s": 3.035,
+      "commands": 52,
+      "present": {
+        "shoulder_pan": -20.0,
+        "shoulder_lift": -93.62637362637362,
+        "elbow_flex": 83.25274725274726,
+        "wrist_flex": 67.82417582417582,
+        "wrist_roll": 2.065934065934066,
+        "gripper": 0.6194081211286993
+      },
+      "last_command": {
+        "shoulder_pan": -21.210784912109375,
+        "shoulder_lift": -92.24175824175825,
+        "elbow_flex": 78.6923076923077,
+        "wrist_flex": 66.04450988769531,
+        "wrist_roll": 1.8810844421386719,
+        "gripper": 0.0
+      },
+      "goal_readback": {
+        "shoulder_pan": -21.23076923076923,
+        "shoulder_lift": -92.3076923076923,
+        "elbow_flex": 78.68131868131869,
+        "wrist_flex": 65.97802197802197,
+        "wrist_roll": 1.8021978021978022,
+        "gripper": 0.0
+      },
+      "goal_minus_command": {
+        "shoulder_pan": -0.01998431865985495,
+        "shoulder_lift": -0.0659340659340586,
+        "elbow_flex": -0.010989010989007397,
+        "wrist_flex": -0.0664879096733415,
+        "wrist_roll": -0.07888663994086964,
+        "gripper": 0.0
+      }
+    },
+    {
+      "elapsed_s": 4.046,
+      "commands": 73,
+      "present": {
+        "shoulder_pan": -24.043956043956044,
+        "shoulder_lift": -85.71428571428571,
+        "elbow_flex": 75.25274725274726,
+        "wrist_flex": 65.36263736263736,
+        "wrist_roll": 2.065934065934066,
+        "gripper": 0.6194081211286993
+      },
+      "last_command": {
+        "shoulder_pan": -25.282854080200195,
+        "shoulder_lift": -84.32967032967034,
+        "elbow_flex": 70.78021978021978,
+        "wrist_flex": 63.23665237426758,
+        "wrist_roll": 1.7599678039550781,
+        "gripper": 0.11343585699796677
+      },
+      "goal_readback": {
+        "shoulder_pan": -25.36263736263736,
+        "shoulder_lift": -84.3956043956044,
+        "elbow_flex": 70.76923076923077,
+        "wrist_flex": 63.16483516483517,
+        "wrist_roll": 1.7142857142857142,
+        "gripper": 0.06882312456985547
+      },
+      "goal_minus_command": {
+        "shoulder_pan": -0.07978328243716604,
+        "shoulder_lift": -0.0659340659340586,
+        "elbow_flex": -0.010989010989007397,
+        "wrist_flex": -0.07181720943241032,
+        "wrist_roll": -0.045682089669363934,
+        "gripper": -0.0446127324281113
+      }
+    },
+    {
+      "elapsed_s": 5.057,
+      "commands": 100,
+      "present": {
+        "shoulder_pan": -27.208791208791208,
+        "shoulder_lift": -76.13186813186813,
+        "elbow_flex": 67.34065934065934,
+        "wrist_flex": 62.02197802197802,
+        "wrist_roll": 1.978021978021978,
+        "gripper": 0.7570543702684102
+      },
+      "last_command": {
+        "shoulder_pan": -29.013151168823242,
+        "shoulder_lift": -74.48351648351648,
+        "elbow_flex": 62.604395604395606,
+        "wrist_flex": 59.646080017089844,
+        "wrist_roll": 0.8009662628173828,
+        "gripper": 0.9543665051460266
+      },
+      "goal_readback": {
+        "shoulder_pan": -29.054945054945055,
+        "shoulder_lift": -74.54945054945055,
+        "elbow_flex": 62.59340659340659,
+        "wrist_flex": 59.56043956043956,
+        "wrist_roll": 0.7472527472527473,
+        "gripper": 0.8947006194081212
+      },
+      "goal_minus_command": {
+        "shoulder_pan": -0.04179388612181256,
+        "shoulder_lift": -0.0659340659340728,
+        "elbow_flex": -0.010989010989014503,
+        "wrist_flex": -0.08564045665028175,
+        "wrist_roll": -0.05371351556463555,
+        "gripper": -0.05966588573790543
+      }
+    },
+    {
+      "elapsed_s": 6.068,
+      "commands": 130,
+      "present": {
+        "shoulder_pan": -28.967032967032967,
+        "shoulder_lift": -64.87912087912088,
+        "elbow_flex": 59.07692307692308,
+        "wrist_flex": 59.032967032967036,
+        "wrist_roll": -3.032967032967033,
+        "gripper": 0.8947006194081212
+      },
+      "last_command": {
+        "shoulder_pan": -30.362117767333984,
+        "shoulder_lift": -63.230769230769226,
+        "elbow_flex": 54.34065934065934,
+        "wrist_flex": 57.00621032714844,
+        "wrist_roll": -4.110063552856445,
+        "gripper": 1.424302101135254
+      },
+      "goal_readback": {
+        "shoulder_pan": -30.373626373626372,
+        "shoulder_lift": -63.2967032967033,
+        "elbow_flex": 54.32967032967033,
+        "wrist_flex": 56.92307692307692,
+        "wrist_roll": -4.175824175824176,
+        "gripper": 1.3764624913971095
+      },
+      "goal_minus_command": {
+        "shoulder_pan": -0.011508606292387924,
+        "shoulder_lift": -0.0659340659340728,
+        "elbow_flex": -0.010989010989014503,
+        "wrist_flex": -0.0831334040715177,
+        "wrist_roll": -0.06576062296773078,
+        "gripper": -0.047839609738144384
+      }
+    },
+    {
+      "elapsed_s": 7.079,
+      "commands": 160,
+      "present": {
+        "shoulder_pan": -31.164835164835164,
+        "shoulder_lift": -52.13186813186813,
+        "elbow_flex": 58.02197802197802,
+        "wrist_flex": 56.92307692307692,
+        "wrist_roll": -6.989010989010989,
+        "gripper": 0.8947006194081212
+      },
+      "last_command": {
+        "shoulder_pan": -32.478214263916016,
+        "shoulder_lift": -50.57142857142857,
+        "elbow_flex": 53.1978021978022,
+        "wrist_flex": 55.35798645019531,
+        "wrist_roll": -7.755603790283203,
+        "gripper": 1.1516494750976562
+      },
+      "goal_readback": {
+        "shoulder_pan": -32.48351648351648,
+        "shoulder_lift": -50.637362637362635,
+        "elbow_flex": 53.18681318681319,
+        "wrist_flex": 55.34065934065934,
+        "wrist_roll": -7.78021978021978,
+        "gripper": 1.1011699931176875
+      },
+      "goal_minus_command": {
+        "shoulder_pan": -0.005302219600466174,
+        "shoulder_lift": -0.0659340659340657,
+        "elbow_flex": -0.010989010989007397,
+        "wrist_flex": -0.017327109535969498,
+        "wrist_roll": -0.024615989936576987,
+        "gripper": -0.050479481979968766
+      }
+    },
+    {
+      "elapsed_s": 8.09,
+      "commands": 190,
+      "present": {
+        "shoulder_pan": -33.0989010989011,
+        "shoulder_lift": -38.24175824175824,
+        "elbow_flex": 48.527472527472526,
+        "wrist_flex": 55.07692307692308,
+        "wrist_roll": -9.186813186813186,
+        "gripper": 1.445285615966965
+      },
+      "last_command": {
+        "shoulder_pan": -33.86164093017578,
+        "shoulder_lift": -36.857142857142854,
+        "elbow_flex": 43.79120879120879,
+        "wrist_flex": 53.79361343383789,
+        "wrist_roll": -10.157576560974121,
+        "gripper": 2.2170863151550293
+      },
+      "goal_readback": {
+        "shoulder_pan": -33.89010989010989,
+        "shoulder_lift": -36.92307692307692,
+        "elbow_flex": 43.78021978021978,
+        "wrist_flex": 53.75824175824176,
+        "wrist_roll": -10.241758241758241,
+        "gripper": 2.202339986235375
+      },
+      "goal_minus_command": {
+        "shoulder_pan": -0.02846895993410925,
+        "shoulder_lift": -0.0659340659340657,
+        "elbow_flex": -0.010989010989007397,
+        "wrist_flex": -0.035371675596131524,
+        "wrist_roll": -0.0841816807841198,
+        "gripper": -0.014746328919654328
+      }
+    },
+    {
+      "elapsed_s": 9.101,
+      "commands": 220,
+      "present": {
+        "shoulder_pan": -34.94505494505494,
+        "shoulder_lift": -27.34065934065934,
+        "elbow_flex": 38.857142857142854,
+        "wrist_flex": 54.1978021978022,
+        "wrist_roll": -11.208791208791208,
+        "gripper": 4.198210598761184
+      },
+      "last_command": {
+        "shoulder_pan": -36.83860397338867,
+        "shoulder_lift": -25.99175824175824,
+        "elbow_flex": 34.20879120879121,
+        "wrist_flex": 52.80415344238281,
+        "wrist_roll": -12.050670623779297,
+        "gripper": 5.53809118270874
+      },
+      "goal_readback": {
+        "shoulder_pan": -36.879120879120876,
+        "shoulder_lift": -26.021978021978022,
+        "elbow_flex": 34.1978021978022,
+        "wrist_flex": 52.79120879120879,
+        "wrist_roll": -12.087912087912088,
+        "gripper": 5.505849965588438
+      },
+      "goal_minus_command": {
+        "shoulder_pan": -0.04051690573220412,
+        "shoulder_lift": -0.030219780219781,
+        "elbow_flex": -0.010989010989014503,
+        "wrist_flex": -0.012944651174024102,
+        "wrist_roll": -0.037241464132790725,
+        "gripper": -0.032241217120302146
+      }
+    },
+    {
+      "elapsed_s": 10.111,
+      "commands": 250,
+      "present": {
+        "shoulder_pan": -36.879120879120876,
+        "shoulder_lift": -18.725274725274726,
+        "elbow_flex": 29.01098901098901,
+        "wrist_flex": 53.84615384615385,
+        "wrist_roll": -12.351648351648352,
+        "gripper": 4.748795595320027
+      },
+      "last_command": {
+        "shoulder_pan": -37.86106491088867,
+        "shoulder_lift": -18.25251007080078,
+        "elbow_flex": 24.36263736263736,
+        "wrist_flex": 53.37474060058594,
+        "wrist_roll": -13.102887153625488,
+        "gripper": 6.307626247406006
+      },
+      "goal_readback": {
+        "shoulder_pan": -37.934065934065934,
+        "shoulder_lift": -18.285714285714285,
+        "elbow_flex": 24.35164835164835,
+        "wrist_flex": 53.31868131868132,
+        "wrist_roll": -13.142857142857142,
+        "gripper": 6.262904335856848
+      },
+      "goal_minus_command": {
+        "shoulder_pan": -0.07300102317726243,
+        "shoulder_lift": -0.03320421491350345,
+        "elbow_flex": -0.01098901098901095,
+        "wrist_flex": -0.0560592819046164,
+        "wrist_roll": -0.03996998923165407,
+        "gripper": -0.044721911549157944
+      }
+    },
+    {
+      "elapsed_s": 11.122,
+      "commands": 280,
+      "present": {
+        "shoulder_pan": -39.604395604395606,
+        "shoulder_lift": -8.527472527472527,
+        "elbow_flex": 18.54945054945055,
+        "wrist_flex": 53.84615384615385,
+        "wrist_roll": -13.582417582417582,
+        "gripper": 7.019958706125258
+      },
+      "last_command": {
+        "shoulder_pan": -40.80450439453125,
+        "shoulder_lift": -7.86083984375,
+        "elbow_flex": 13.989010989010989,
+        "wrist_flex": 54.05647277832031,
+        "wrist_roll": -14.394074440002441,
+        "gripper": 7.2734761238098145
+      },
+      "goal_readback": {
+        "shoulder_pan": -40.83516483516483,
+        "shoulder_lift": -7.912087912087912,
+        "elbow_flex": 13.978021978021978,
+        "wrist_flex": 54.02197802197802,
+        "wrist_roll": -14.461538461538462,
+        "gripper": 7.226428079834825
+      },
+      "goal_minus_command": {
+        "shoulder_pan": -0.030660440633582198,
+        "shoulder_lift": -0.0512480683379124,
+        "elbow_flex": -0.01098901098901095,
+        "wrist_flex": -0.0344947563422906,
+        "wrist_roll": -0.06746402153602027,
+        "gripper": -0.047048043974989184
+      }
+    },
+    {
+      "elapsed_s": 12.132,
+      "commands": 310,
+      "present": {
+        "shoulder_pan": -43.56043956043956,
+        "shoulder_lift": 2.197802197802198,
+        "elbow_flex": 7.824175824175824,
+        "wrist_flex": 55.78021978021978,
+        "wrist_roll": -15.956043956043956,
+        "gripper": 10.116999311768755
+      },
+      "last_command": {
+        "shoulder_pan": -43.917266845703125,
+        "shoulder_lift": 1.9251174926757812,
+        "elbow_flex": 3.0879120879120876,
+        "wrist_flex": 56.73558807373047,
+        "wrist_roll": -15.996167182922363,
+        "gripper": 9.972907066345215
+      },
+      "goal_readback": {
+        "shoulder_pan": -44.0,
+        "shoulder_lift": 1.8461538461538463,
+        "elbow_flex": 3.076923076923077,
+        "wrist_flex": 56.65934065934066,
+        "wrist_roll": -16.043956043956044,
+        "gripper": 9.910529938059188
+      },
+      "goal_minus_command": {
+        "shoulder_pan": -0.082733154296875,
+        "shoulder_lift": -0.078963646521935,
+        "elbow_flex": -0.010989010989010506,
+        "wrist_flex": -0.07624741438981175,
+        "wrist_roll": -0.04778886103368052,
+        "gripper": -0.06237712828602682
+      }
+    },
+    {
+      "elapsed_s": 13.144,
+      "commands": 340,
+      "present": {
+        "shoulder_pan": -44.61538461538461,
+        "shoulder_lift": 7.648351648351649,
+        "elbow_flex": -1.3186813186813187,
+        "wrist_flex": 58.505494505494504,
+        "wrist_roll": -16.307692307692307,
+        "gripper": 13.007570543702684
+      },
+      "last_command": {
+        "shoulder_pan": -44.68268585205078,
+        "shoulder_lift": 6.6976776123046875,
+        "elbow_flex": -5.967032967032967,
+        "wrist_flex": 59.44731521606445,
+        "wrist_roll": -16.57501220703125,
+        "gripper": 14.017748832702637
+      },
+      "goal_readback": {
+        "shoulder_pan": -44.7032967032967,
+        "shoulder_lift": 6.681318681318682,
+        "elbow_flex": -5.978021978021978,
+        "wrist_flex": 59.38461538461539,
+        "wrist_roll": -16.65934065934066,
+        "gripper": 13.97109428768066
+      },
+      "goal_minus_command": {
+        "shoulder_pan": -0.020610851245919548,
+        "shoulder_lift": -0.016358930986005937,
+        "elbow_flex": -0.01098901098901095,
+        "wrist_flex": -0.06269983144906632,
+        "wrist_roll": -0.08432845230941055,
+        "gripper": -0.04665454502197619
+      }
+    },
+    {
+      "elapsed_s": 14.154,
+      "commands": 370,
+      "present": {
+        "shoulder_pan": -44.61538461538461,
+        "shoulder_lift": 11.956043956043956,
+        "elbow_flex": -7.824175824175824,
+        "wrist_flex": 61.23076923076923,
+        "wrist_roll": -16.483516483516482,
+        "gripper": 15.554026152787337
+      },
+      "last_command": {
+        "shoulder_pan": -44.848480224609375,
+        "shoulder_lift": 11.134010314941406,
+        "elbow_flex": -12.205924987792969,
+        "wrist_flex": 61.74332046508789,
+        "wrist_roll": -16.544452667236328,
+        "gripper": 16.619556427001953
+      },
+      "goal_readback": {
+        "shoulder_pan": -44.879120879120876,
+        "shoulder_lift": 11.076923076923077,
+        "elbow_flex": -12.219780219780219,
+        "wrist_flex": 61.67032967032967,
+        "wrist_roll": -16.571428571428573,
+        "gripper": 16.58637302133517
+      },
+      "goal_minus_command": {
+        "shoulder_pan": -0.030640654511500998,
+        "shoulder_lift": -0.0570872380183296,
+        "elbow_flex": -0.01385523198725025,
+        "wrist_flex": -0.07299079475821912,
+        "wrist_roll": -0.026975904192244826,
+        "gripper": -0.03318340566678302
+      }
+    },
+    {
+      "elapsed_s": 15.163,
+      "commands": 400,
+      "present": {
+        "shoulder_pan": -44.7032967032967,
+        "shoulder_lift": 15.208791208791208,
+        "elbow_flex": -13.538461538461538,
+        "wrist_flex": 63.86813186813187,
+        "wrist_roll": -16.65934065934066,
+        "gripper": 16.58637302133517
+      },
+      "last_command": {
+        "shoulder_pan": -44.84585189819336,
+        "shoulder_lift": 14.754661560058594,
+        "elbow_flex": -17.83588409423828,
+        "wrist_flex": 64.14268493652344,
+        "wrist_roll": -16.691329956054688,
+        "gripper": 18.164508819580078
+      },
+      "goal_readback": {
+        "shoulder_pan": -44.879120879120876,
+        "shoulder_lift": 14.68131868131868,
+        "elbow_flex": -17.846153846153847,
+        "wrist_flex": 64.13186813186813,
+        "wrist_roll": -16.747252747252748,
+        "gripper": 18.10048176187199
+      },
+      "goal_minus_command": {
+        "shoulder_pan": -0.03326898092751662,
+        "shoulder_lift": -0.07334287873991308,
+        "elbow_flex": -0.01026975191556545,
+        "wrist_flex": -0.0108168046553061,
+        "wrist_roll": -0.05592279119806065,
+        "gripper": -0.06402705770808836
+      }
+    },
+    {
+      "elapsed_s": 16.174,
+      "commands": 430,
+      "present": {
+        "shoulder_pan": -44.7032967032967,
+        "shoulder_lift": 17.846153846153847,
+        "elbow_flex": -17.406593406593405,
+        "wrist_flex": 65.27472527472527,
+        "wrist_roll": -16.65934065934066,
+        "gripper": 18.926359256710256
+      },
+      "last_command": {
+        "shoulder_pan": -44.684322357177734,
+        "shoulder_lift": 17.756134033203125,
+        "elbow_flex": -21.667625427246094,
+        "wrist_flex": 65.7281723022461,
+        "wrist_roll": -16.87445068359375,
+        "gripper": 19.172649383544922
+      },
+      "goal_readback": {
+        "shoulder_pan": -44.7032967032967,
+        "shoulder_lift": 17.67032967032967,
+        "elbow_flex": -21.714285714285715,
+        "wrist_flex": 65.71428571428571,
+        "wrist_roll": -16.923076923076923,
+        "gripper": 19.13282863041982
+      },
+      "goal_minus_command": {
+        "shoulder_pan": -0.018974346118966423,
+        "shoulder_lift": -0.0858043628734535,
+        "elbow_flex": -0.04666028703962155,
+        "wrist_flex": -0.013886587960385555,
+        "wrist_roll": -0.04862623948317335,
+        "gripper": -0.03982075312510247
+      }
+    },
+    {
+      "elapsed_s": 17.185,
+      "commands": 460,
+      "present": {
+        "shoulder_pan": -44.7032967032967,
+        "shoulder_lift": 20.395604395604394,
+        "elbow_flex": -21.802197802197803,
+        "wrist_flex": 67.2967032967033,
+        "wrist_roll": -16.835164835164836,
+        "gripper": 20.37164487267722
+      },
+      "last_command": {
+        "shoulder_pan": -44.84723663330078,
+        "shoulder_lift": 19.065757751464844,
+        "elbow_flex": -24.63323974609375,
+        "wrist_flex": 67.64466857910156,
+        "wrist_roll": -17.13689613342285,
+        "gripper": 20.56174659729004
+      },
+      "goal_readback": {
+        "shoulder_pan": -44.879120879120876,
+        "shoulder_lift": 18.98901098901099,
+        "elbow_flex": -24.703296703296704,
+        "wrist_flex": 67.56043956043956,
+        "wrist_roll": -17.186813186813186,
+        "gripper": 20.50929112181693
+      },
+      "goal_minus_command": {
+        "shoulder_pan": -0.03188424582009475,
+        "shoulder_lift": -0.0767467624538547,
+        "elbow_flex": -0.07005695720295435,
+        "wrist_flex": -0.0842290186620005,
+        "wrist_roll": -0.04991705339033459,
+        "gripper": -0.052455475473109914
+      }
+    },
+    {
+      "elapsed_s": 18.196,
+      "commands": 490,
+      "present": {
+        "shoulder_pan": -44.7032967032967,
+        "shoulder_lift": 20.747252747252748,
+        "elbow_flex": -22.76923076923077,
+        "wrist_flex": 68.96703296703296,
+        "wrist_roll": -17.01098901098901,
+        "gripper": 21.679284239504472
+      },
+      "last_command": {
+        "shoulder_pan": -44.82646560668945,
+        "shoulder_lift": 19.21843719482422,
+        "elbow_flex": -25.38043212890625,
+        "wrist_flex": 68.7934799194336,
+        "wrist_roll": -17.297996520996094,
+        "gripper": 20.955976486206055
+      },
+      "goal_readback": {
+        "shoulder_pan": -44.879120879120876,
+        "shoulder_lift": 19.164835164835164,
+        "elbow_flex": -25.406593406593405,
+        "wrist_flex": 68.79120879120879,
+        "wrist_roll": -17.36263736263736,
+        "gripper": 20.922229869236062
+      },
+      "goal_minus_command": {
+        "shoulder_pan": -0.05265527243142287,
+        "shoulder_lift": -0.0536020299890545,
+        "elbow_flex": -0.02616127768715515,
+        "wrist_flex": -0.002271128224805352,
+        "wrist_roll": -0.0646408416412676,
+        "gripper": -0.03374661696999226
+      }
+    },
+    {
+      "elapsed_s": 19.208,
+      "commands": 520,
+      "present": {
+        "shoulder_pan": -44.79120879120879,
+        "shoulder_lift": 20.747252747252748,
+        "elbow_flex": -23.736263736263737,
+        "wrist_flex": 69.14285714285714,
+        "wrist_roll": -17.186813186813186,
+        "gripper": 20.37164487267722
+      },
+      "last_command": {
+        "shoulder_pan": -44.51939392089844,
+        "shoulder_lift": 19.52806854248047,
+        "elbow_flex": -26.814041137695312,
+        "wrist_flex": 70.26921081542969,
+        "wrist_roll": -16.978147506713867,
+        "gripper": 19.295251846313477
+      },
+      "goal_readback": {
+        "shoulder_pan": -44.527472527472526,
+        "shoulder_lift": 19.516483516483518,
+        "elbow_flex": -26.9010989010989,
+        "wrist_flex": 70.1978021978022,
+        "wrist_roll": -17.01098901098901,
+        "gripper": 19.270474879559533
+      },
+      "goal_minus_command": {
+        "shoulder_pan": -0.008078606574088099,
+        "shoulder_lift": -0.011585025996950549,
+        "elbow_flex": -0.08705776340358895,
+        "wrist_flex": -0.0714086176274833,
+        "wrist_roll": -0.03284150427514376,
+        "gripper": -0.024776966753943697
+      }
+    },
+    {
+      "elapsed_s": 20.219,
+      "commands": 550,
+      "present": {
+        "shoulder_pan": -44.879120879120876,
+        "shoulder_lift": 20.747252747252748,
+        "elbow_flex": -24.35164835164835,
+        "wrist_flex": 69.49450549450549,
+        "wrist_roll": -17.186813186813186,
+        "gripper": 21.059876118375776
+      },
+      "last_command": {
+        "shoulder_pan": -43.5693359375,
+        "shoulder_lift": 19.30768585205078,
+        "elbow_flex": -26.4158935546875,
+        "wrist_flex": 70.13599395751953,
+        "wrist_roll": -16.839752197265625,
+        "gripper": 20.250892639160156
+      },
+      "goal_readback": {
+        "shoulder_pan": -43.64835164835165,
+        "shoulder_lift": 19.252747252747252,
+        "elbow_flex": -26.46153846153846,
+        "wrist_flex": 70.10989010989012,
+        "wrist_roll": -16.923076923076923,
+        "gripper": 20.23399862353751
+      },
+      "goal_minus_command": {
+        "shoulder_pan": -0.0790157108516496,
+        "shoulder_lift": -0.0549385993035294,
+        "elbow_flex": -0.0456449068509599,
+        "wrist_flex": -0.026103847629414645,
+        "wrist_roll": -0.08332472581129835,
+        "gripper": -0.01689401562264692
+      }
+    }
+  ]
+}

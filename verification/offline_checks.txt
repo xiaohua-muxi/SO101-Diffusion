@@ -1,0 +1,151 @@
+$ python -B -m unittest discover -s tests -v
+CURRENT: shoulder_pan=0.00, shoulder_lift=0.00, elbow_flex=0.00, wrist_flex=0.00, wrist_roll=0.00, gripper=0.00
+START_POSE_GAPS: shoulder_pan=0.00, shoulder_lift=0.00, elbow_flex=0.00, wrist_flex=0.00, wrist_roll=0.00, gripper=0.00
+STAGE=probe, LIMIT=0.8s, LAYOUT=X/X.
+COMMAND_LEAD_LIMITS: shoulder_pan=2.00, shoulder_lift=2.00, elbow_flex=2.00, wrist_flex=2.00, wrist_roll=2.00, gripper=4.00
+Stop keys: Space / Q / Esc. Keep the independent stop accessible.
+Arming in 3 s...
+2...
+1...
+START_POSE_GAPS: shoulder_pan=0.00, shoulder_lift=0.00, elbow_flex=0.00, wrist_flex=0.00, wrist_roll=0.00, gripper=0.00
+FIRST_TARGET_GAP: arm=0.50 deg, gripper=0.50 %-points
+FIRST_PLAN_TAIL_DELTA: shoulder_pan=+0.50 deg, shoulder_lift=+0.50 deg, elbow_flex=+0.50 deg
+0.1s plan=1 sent=1 age=67ms gripper=0.0% target=0.5%
+HOLD_GOAL_READBACK_OK: torque unchanged.
+CURRENT: shoulder_pan=0.00, shoulder_lift=0.00, elbow_flex=0.00, wrist_flex=0.00, wrist_roll=0.00, gripper=0.00
+START_POSE_GAPS: shoulder_pan=0.00, shoulder_lift=0.00, elbow_flex=0.00, wrist_flex=0.00, wrist_roll=0.00, gripper=0.00
+STAGE=probe, LIMIT=0.8s, LAYOUT=X/X.
+COMMAND_LEAD_LIMITS: shoulder_pan=2.00, shoulder_lift=2.00, elbow_flex=2.00, wrist_flex=2.00, wrist_roll=2.00, gripper=4.00
+Stop keys: Space / Q / Esc. Keep the independent stop accessible.
+Arming in 3 s...
+2...
+1...
+START_POSE_GAPS: shoulder_pan=0.00, shoulder_lift=0.00, elbow_flex=0.00, wrist_flex=0.00, wrist_roll=0.00, gripper=0.00
+CURRENT: shoulder_pan=0.00, shoulder_lift=0.00, elbow_flex=0.00, wrist_flex=0.00, wrist_roll=0.00, gripper=0.00
+START_POSE_GAPS: shoulder_pan=0.00, shoulder_lift=0.00, elbow_flex=0.00, wrist_flex=0.00, wrist_roll=0.00, gripper=0.00
+STAGE=probe, LIMIT=0.8s, LAYOUT=X/X.
+COMMAND_LEAD_LIMITS: shoulder_pan=2.00, shoulder_lift=2.00, elbow_flex=2.00, wrist_flex=2.00, wrist_roll=2.00, gripper=4.00
+Stop keys: Space / Q / Esc. Keep the independent stop accessible.
+Arming in 3 s...
+2...
+1...
+START_POSE_GAPS: shoulder_pan=0.00, shoulder_lift=0.00, elbow_flex=0.00, wrist_flex=0.00, wrist_roll=0.00, gripper=0.00
+FIRST_TARGET_GAP: arm=0.50 deg, gripper=0.50 %-points
+FIRST_PLAN_TAIL_DELTA: shoulder_pan=+0.50 deg, shoulder_lift=+0.50 deg, elbow_flex=+0.50 deg
+HOLD_GOAL_READBACK_OK: torque unchanged.
+CURRENT: shoulder_pan=0.00, shoulder_lift=0.00, elbow_flex=0.00, wrist_flex=0.00, wrist_roll=0.00, gripper=0.00
+START_POSE_GAPS: shoulder_pan=0.00, shoulder_lift=0.00, elbow_flex=0.00, wrist_flex=0.00, wrist_roll=0.00, gripper=0.00
+STAGE=probe, LIMIT=0.8s, LAYOUT=X/X.
+COMMAND_LEAD_LIMITS: shoulder_pan=2.00, shoulder_lift=2.00, elbow_flex=2.00, wrist_flex=2.00, wrist_roll=2.00, gripper=4.00
+Stop keys: Space / Q / Esc. Keep the independent stop accessible.
+Arming in 3 s...
+2...
+1...
+START_POSE_GAPS: shoulder_pan=0.00, shoulder_lift=0.00, elbow_flex=0.00, wrist_flex=0.00, wrist_roll=0.00, gripper=0.00
+DIFFUSION_REFERENCE_TO_MATCH: shoulder_pan=0.00, shoulder_lift=0.00, elbow_flex=0.00, wrist_flex=0.00, wrist_roll=0.00, gripper=0.00
+本轮回位以这行 DIFFUSION_REFERENCE_TO_MATCH 为准。
+CURRENT: shoulder_pan=0.00, shoulder_lift=0.00, elbow_flex=0.00, wrist_flex=0.00, wrist_roll=0.00, gripper=0.00
+START_POSE_GAPS: shoulder_pan=0.00, shoulder_lift=0.00, elbow_flex=0.00, wrist_flex=0.00, wrist_roll=0.00, gripper=0.00
+START_POSE_GAPS: shoulder_pan=0.00, shoulder_lift=0.00, elbow_flex=0.00, wrist_flex=0.00, wrist_roll=0.00, gripper=0.00
+FIRST_TARGET_GAP: arm=0.50 deg, gripper=0.50 %-points
+FIRST_PLAN_TAIL_DELTA: shoulder_pan=+0.50 deg, shoulder_lift=+0.50 deg, elbow_flex=+0.50 deg
+0.1s plan=1 sent=0 age=67ms gripper=0.0% target=0.5%
+CURRENT: shoulder_pan=0.00, shoulder_lift=0.00, elbow_flex=0.00, wrist_flex=0.00, wrist_roll=0.00, gripper=0.00
+START_POSE_GAPS: shoulder_pan=0.00, shoulder_lift=0.00, elbow_flex=0.00, wrist_flex=0.00, wrist_roll=0.00, gripper=0.00
+STAGE=probe, LIMIT=0.8s, LAYOUT=X/X.
+COMMAND_LEAD_LIMITS: shoulder_pan=2.00, shoulder_lift=2.00, elbow_flex=2.00, wrist_flex=2.00, wrist_roll=2.00, gripper=4.00
+Stop keys: Space / Q / Esc. Keep the independent stop accessible.
+Arming in 3 s...
+2...
+1...
+START_POSE_GAPS: shoulder_pan=0.00, shoulder_lift=0.00, elbow_flex=0.00, wrist_flex=0.00, wrist_roll=0.00, gripper=0.00
+FIRST_TARGET_GAP: arm=0.50 deg, gripper=0.50 %-points
+FIRST_PLAN_TAIL_DELTA: shoulder_pan=+0.50 deg, shoulder_lift=+0.50 deg, elbow_flex=+0.50 deg
+0.3s plan=1 sent=1 age=333ms gripper=0.0% target=0.5%
+HOLD_GOAL_READBACK_OK: torque unchanged.
+CURRENT: shoulder_pan=0.00, shoulder_lift=0.00, elbow_flex=0.00, wrist_flex=0.00, wrist_roll=0.00, gripper=0.00
+START_POSE_GAPS: shoulder_pan=0.00, shoulder_lift=0.00, elbow_flex=0.00, wrist_flex=0.00, wrist_roll=0.00, gripper=0.00
+STAGE=probe, LIMIT=0.8s, LAYOUT=X/X.
+COMMAND_LEAD_LIMITS: shoulder_pan=2.00, shoulder_lift=2.00, elbow_flex=2.00, wrist_flex=2.00, wrist_roll=2.00, gripper=4.00
+Stop keys: Space / Q / Esc. Keep the independent stop accessible.
+Arming in 3 s...
+2...
+1...
+START_POSE_GAPS: shoulder_pan=0.00, shoulder_lift=0.00, elbow_flex=0.00, wrist_flex=0.00, wrist_roll=0.00, gripper=0.00
+FIRST_TARGET_GAP: arm=0.50 deg, gripper=0.50 %-points
+FIRST_PLAN_TAIL_DELTA: shoulder_pan=+0.50 deg, shoulder_lift=+0.50 deg, elbow_flex=+0.50 deg
+STATE_AUDIT_REPORT: C:\Users\Lenovo\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\AC\#!sandbox.{ac82266a-a0ee-4cd5-bfd1-83e2bff93e87}\Temp\tmpupvjac4n\state_audit_20261128_000259_681987.json
+STATE_AUDIT_REPORT: C:\Users\Lenovo\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\AC\#!sandbox.{ac82266a-a0ee-4cd5-bfd1-83e2bff93e87}\Temp\tmpqnycezni\state_audit_20261128_000259_696408.json
+test_act_model_rejected_by_diffusion_validation (test_runtime.RuntimeTests.test_act_model_rejected_by_diffusion_validation) ... ok
+test_blocking_write_cannot_cause_catchup_burst (test_runtime.RuntimeTests.test_blocking_write_cannot_cause_catchup_burst) ... ok
+test_expired_plans_are_not_sent (test_runtime.RuntimeTests.test_expired_plans_are_not_sent) ... ok
+test_failed_write_still_attempts_hold (test_runtime.RuntimeTests.test_failed_write_still_attempts_hold) ... ok
+test_following_guard_unchanged_stall_and_progress (test_runtime.RuntimeTests.test_following_guard_unchanged_stall_and_progress) ... ok
+test_freshness_each_source (test_runtime.RuntimeTests.test_freshness_each_source) ... ok
+test_initial_gap_rejected_before_write (test_runtime.RuntimeTests.test_initial_gap_rejected_before_write) ... ok
+test_packaged_leader_selected_before_external_fallback (test_runtime.RuntimeTests.test_packaged_leader_selected_before_external_fallback) ... ok
+test_prediction_never_writes_or_holds (test_runtime.RuntimeTests.test_prediction_never_writes_or_holds) ... ok
+test_probe_checks_following_while_waiting_for_next_plan (test_runtime.RuntimeTests.test_probe_checks_following_while_waiting_for_next_plan) ... ok
+test_slow_position_read_prevents_motion (test_runtime.RuntimeTests.test_slow_position_read_prevents_motion) ... ok
+test_state_audit_invalid_calibration_fails_before_connection (test_runtime.RuntimeTests.test_state_audit_invalid_calibration_fails_before_connection) ... ok
+test_state_audit_read_only (test_runtime.RuntimeTests.test_state_audit_read_only) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.075s
+
+OK
+
+exit=0; expected=0
+
+$ python -B lab_execute/diffusion_lab.py --help
+usage: diffusion_lab.py [-h] [--model MODEL | --checkpoint {7500,10000}]
+                        [--calibration CALIBRATION] [--out OUT]
+                        [--episode EPISODE] [--top TOP] [--wrist WRIST]
+                        [--port PORT] [--leader-port LEADER_PORT]
+                        [--views-confirmed]
+                        [{menu,verify,view,reset,leader,servo-status,state-audit,predict,probe,lift,full}]
+
+Supervised deployment of the SO-101 70-demo Diffusion Policy on Windows.
+
+positional arguments:
+  {menu,verify,view,reset,leader,servo-status,state-audit,predict,probe,lift,full}
+
+options:
+  -h, --help            show this help message and exit
+  --model MODEL
+  --checkpoint {7500,10000}
+  --calibration CALIBRATION
+  --out OUT
+  --episode EPISODE
+  --top TOP
+  --wrist WRIST
+  --port PORT
+  --leader-port LEADER_PORT
+  --views-confirmed
+
+This CLI runs Diffusion only. ACT70 is an internal adapter, not a supported
+CLI mode. The archived ACT60 entry is ACT_real_robot_test_20261118/act_lab.py;
+see CHANGE_REPORT_zh.md.
+
+exit=0; expected=0
+
+$ python -B ACT_real_robot_test_20261118/act_lab.py self-test
+SELF_TEST_OK
+
+exit=0; expected=0
+
+$ python -B lab_execute/diffusion_lab.py verify --model model_metadata
+ERROR: Model weights missing or incomplete: C:\Users\Lenovo\Documents\Codex\2026-11-27\referenced-chatgpt-conversation-this-is-an\work\fixed\model_metadata\model.safetensors
+
+exit=1; expected=1
+
+In-memory syntax/AST checks passed:
+original\ACT_real_robot_test_20261118\act_lab.py
+original\lab_execute\act70_policy.py
+original\lab_execute\diffusion_lab.py
+original\lab_execute\lab_shadow.py
+fixed\ACT_real_robot_test_20261118\act_lab.py
+fixed\lab_execute\act70_policy.py
+fixed\lab_execute\diffusion_lab.py
+fixed\lab_execute\lab_shadow.py
+fixed\tests\test_runtime.py
